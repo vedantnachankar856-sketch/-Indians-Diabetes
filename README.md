@@ -61,22 +61,4 @@ The dataset used is based on the **PIMA Indians Diabetes Dataset**, commonly use
 
 ---
 
-## ▶️ Run Locally
-
-```bash
-git clone https://github.com/vedantnachankar856-sketch/-Indians-Diabetes
-cd -Indians-Diabetes
-pip install -r requirements.txt
-streamlit run app.py
-py
-🌐 Deployment (Streamlit Cloud)
-Upload project to GitHub
-Go to https://streamlit.io/cloud
-Click "New App"
-Select repo
-Deploy
-👨‍💻 Author
-
-Vedant Nachankar
-🔗 LinkedIn: https://www.linkedin.com/in/vedant-nachankar-6396783b1
 
